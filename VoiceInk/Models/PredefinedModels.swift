@@ -318,6 +318,16 @@ import Foundation
             accuracy: 0.95,
             isMultilingual: true,
             supportedLanguages: getLanguageDictionary(isMultilingual: true, provider: .gemini)
+        ),
+        CloudModel(
+            name: "gemini-3.1-flash-lite-preview",
+            displayName: "Gemini 3.1 Flash Lite",
+            description: "Google's lightweight model optimized for speed and efficiency",
+            provider: .gemini,
+            speed: 0.95,
+            accuracy: 0.92,
+            isMultilingual: true,
+            supportedLanguages: getLanguageDictionary(isMultilingual: true, provider: .gemini)
         )
         ,
         CloudModel(
